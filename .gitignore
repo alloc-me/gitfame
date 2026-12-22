@@ -1,0 +1,5 @@
+/gitfame
+/gitfame.exe
+.DS_Store
+*.test
+coverage.out
